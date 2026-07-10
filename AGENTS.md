@@ -26,3 +26,19 @@ and displays the result on the page.
 
 Requests go to `https://api.dictionaryapi.dev/api/v2/entries/en/<word>`.
 No API key is required.
+
+## Code style
+
+- Tabs for indentation, not spaces
+- Opening braces on a new line for functions, `if` statements, classes,
+  and loops — except arrow function variables, which keep the brace on
+  the same line (`const doSomething = () => {`)
+- No space between `if` and `(`
+- One-line `if` statements skip braces entirely
+- Imports ordered by statement length, longest first — no grouping by
+  third-party vs. local
+- Ignore any console logs
+- Avoid comments; only add them where intent genuinely isn't obvious
+  from the code
+- Keep the page and its tests colocated in `app/`; don't split into
+  extra components/directories unless the file actually grows large
